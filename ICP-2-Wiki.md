@@ -13,12 +13,12 @@ Send information from our sensor to ThingSpeak via a Wifi Module
 Process
 
 
-![]https://github.com/plfoley10/IoT-Robotics/blob/master/ICP2/Documentation/2020-02-03.jpg
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP2/Documentation/2020-02-03.jpg)
 
 Circuit Given (We had to change this circuit and use another board with a Wifi module built-in since most of the modules given in the class are fried and that includes some modules we've bought for the sake of this ICP)
 
 
-![]https://github.com/plfoley10/IoT-Robotics/blob/master/ICP2/Documentation/Annotation%202020-02-03%20200907.png
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP2/Documentation/Annotation%202020-02-03%20200907.png)
 
 
 Conclusion
