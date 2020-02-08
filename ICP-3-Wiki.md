@@ -19,3 +19,11 @@ Images
 Video
 
 
+https://www.youtube.com/watch?v=zL1DqbNCbNw&feature=youtu.be
+
+
+Conclusion
+
+
+The major challenge for this ICP was getting multiple modules to collaborate with each other. This forced us to be very conscientious about when the sensors can read. This also posed a challenge with thingspeak, and we ultimately decided to make one master get request to update our channel instead of several smaller requests. Lastly, we learned weather stations really don't need to be that pricey.
+
