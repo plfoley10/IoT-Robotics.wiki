@@ -8,12 +8,21 @@ Objectives
 
 
 -Use the provided sensors and circuits and make sure they are running
+
+
 -Combine all sensors in one huge weather station
+
+
 connect the LCD from last ICP to show the result from those sensors
+
+
 -Connect the station to thingSpeak for visualization
 
 
 Images
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP3/Documentation/2020-02-07%20(2).jpg)
 
 
 Video
