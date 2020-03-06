@@ -12,12 +12,34 @@ Build a flow on Node RED to convert temperature from Celsius to Fahrenheit. Buil
 
 Methods and Workflow
 
+1. Write a function to switch LED lights from green to yellow to red.
 
-Write a function to switch LED lights from green to yellow to red. 
-Use a switch and the function node to control the Arduino.    
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP6/Documentation/Toggle%20output%20on%20input.png)
+
+
+2. Use a switch and the function node to control the Arduino.
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP6/Documentation/FlowDiagram.png)    
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP6/Documentation/image1.jpg)
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP6/Documentation/image2.jpg)
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP6/Documentation/image3.jpg)
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP6/Documentation/image4.jpg)
 
  
 Circuit Diagrams
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP6/Documentation/diagram.png)
 
 
 Videos
