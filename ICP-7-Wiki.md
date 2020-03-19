@@ -31,14 +31,16 @@ Circuit Output and Screen shots
 ![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP7/Documentation/screen_shot-6.jpg)
 
 
-
-
-    
-
 Temperature Sensor Output posted to social Media
 
 
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP7/Documentation/screen_shot-9.png)
+
+
 Circuit Diagrams
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP7/Documentation/screen_shot-7.png)
 
 
 Videos
