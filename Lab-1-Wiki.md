@@ -50,21 +50,46 @@ Light Sensor covered by hand
 Temperature and Humidity Station
 
 
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/temp_humidity.png)
+
+
 ![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/HighTemp.png)
 
 
 Pressure and Light Sensor
 
 
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/pressure_light.png)
+
+
 Concentration and Beat Sensor
 
 
+https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/concentration_beat.png
+
+
 Circuit Diagram Images:
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/ckt_1.JPG)
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/ckt_2.JPG)
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/ckt_3.JPG)
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/ckt_4.JPG)
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/ckt_5.JPG)
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/ckt_6.JPG)
      
 
 Video
+
+
 Light, Temperature and Weather Sensor Video
 https://youtu.be/LRNOWx4hgHE
+
 
 Circuit Diagrams
 
@@ -73,6 +98,9 @@ Circuit Diagrams
 
 
 All Charts
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/all-chart.png)
 
 
 Conclusion
