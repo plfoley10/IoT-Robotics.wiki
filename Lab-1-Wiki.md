@@ -53,9 +53,6 @@ Temperature and Humidity Station
 ![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/temp_humidity.png)
 
 
-![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/HighTemp.png)
-
-
 Pressure and Light Sensor
 
 
@@ -65,7 +62,7 @@ Pressure and Light Sensor
 Concentration and Beat Sensor
 
 
-https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/concentration_beat.png
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%201/Documentation/concentration_beat.png)
 
 
 Circuit Diagram Images:
