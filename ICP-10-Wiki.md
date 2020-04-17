@@ -13,8 +13,11 @@ The step by step instruction provided in the booklet were followed. The code was
 Testing
 
 Bluetooth Mode
+
 IR-Remote Control Mode
+
 Obstacle-avoidance Mode
+
 Line-tracking mode
 
 
@@ -22,3 +25,6 @@ Line-tracking mode
 
 
 Video Presentation
+
+
+[https://www.youtube.com/watch?v=1i147S9KPJU&feature=youtu.be](Driving Robot)
