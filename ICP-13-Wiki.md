@@ -26,17 +26,22 @@ We will be classifying images and detecting objects by a bounding box.
 
 The script runs continuously and the camera is activated. The output window will display the object category and the rectangular box will detect the object.
 
-Output:
-
 Output 1
 
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP8/Documentation/object1.png)
 
 
 Output 2
 
 
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP8/Documentation/object2.png)
 
-Output 3
+
+Output 3 
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP8/Documentation/object3.png)
 
 
 
