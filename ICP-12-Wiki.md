@@ -19,10 +19,6 @@ The approach was to use the usb cable to connect the arduino to the raspberry pi
 Serial.print(ultrasonic sensor value)
 
 
-Output:
-
-
-
 Parameters:
 
 The tools used are
