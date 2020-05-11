@@ -17,6 +17,8 @@ Obstacle-avoidance Mode
 Line-tracking mode
 
 
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/ICP10/Documentation/20200416_162416.jpg)
+
 
 Video Presentation
 
