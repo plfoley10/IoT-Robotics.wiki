@@ -35,7 +35,25 @@ The first step was to connect all the sensors with Arduino Yun REV2 and make sur
 on/off UI
 
 
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%202/Documentation/UI_sc1.png)
+
+
 Circuit Diagram Images:
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%202/Documentation/ckt_1.JPG)
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%202/Documentation/DustLCD.jpg)
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%202/Documentation/Hightemp.jpg)
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%202/Documentation/LightCovered.jpg)
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%202/Documentation/LightUncovered.jpg)
      
 
 Video
@@ -44,6 +62,9 @@ Video
 https://youtu.be/4Vld4Eu7M8M
 
 Circuit Diagrams
+
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Lab%202/Documentation/CircuitDiagram.png)
 
 
 What was explored
