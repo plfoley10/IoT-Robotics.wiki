@@ -16,12 +16,19 @@ Motion Sensor
 Setup
 
 
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Project/documentation/setup.jpg)
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Project/documentation/encoding.png)
+
 After physical system is set up, faces to be detected must be encoded and used to train the HAAR Cascades model. Around 20 images seemed to show acceptable results
 
 
 Results
 
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Project/documentation/detect_live.png)
 
+
+![](https://github.com/plfoley10/IoT-Robotics/blob/master/Project/documentation/InkedScreenshot_20200511-160144_LI.jpg)
 
 
 * Motion detection works reliably on a loop
